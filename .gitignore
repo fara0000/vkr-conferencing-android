@@ -1,0 +1,45 @@
+## Gradle
+.gradle/
+build/
+out/
+!gradle-wrapper.jar
+gradle-app.setting
+.gradletasknamecache
+
+## Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+local.properties
+captures/
+*.hprof
+
+## Android SDK
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+gen/
+
+## Native
+.cxx/
+.externalNativeBuild/
+
+## Keystores & secrets
+*.jks
+*.keystore
+google-services.json
+!**/google-services.json.example
+
+## macOS
+.DS_Store
+._*
+
+## Editor
+.vscode/
+*.swp
+
+## Telemetry dumps
+telemetry/
+*.jsonl

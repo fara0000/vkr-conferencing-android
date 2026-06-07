@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file to app/google-services.json after replacing the placeholders with credentials from your Firebase project. Approach C (FCM High-Priority + ConnectionService) requires this file. Approaches A and B build without it.",
+  "project_info": {
+    "project_number": "REPLACE_WITH_PROJECT_NUMBER",
+    "project_id": "REPLACE_WITH_PROJECT_ID",
+    "storage_bucket": "REPLACE_WITH_BUCKET.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:REPLACE_WITH_APP_ID",
+        "android_client_info": {
+          "package_name": "com.vkr.conferencing"
+        }
+      },
+      "api_key": [
+        { "current_key": "REPLACE_WITH_API_KEY" }
+      ],
+      "services": {
+        "appinvite_service": { "other_platform_oauth_client": [] }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VKR Conferencing</string>
+
+    <string name="tab_call">Call</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_telemetry">Telemetry</string>
+
+    <string name="approach_a_short">A · WS</string>
+    <string name="approach_b_short">B · Push</string>
+    <string name="approach_c_short">C · FCM HP</string>
+
+    <string name="approach_a_long">Approach A — incoming calls arrive only through the WebSocket. DR in Killed ≈ 0 %. Useful as a control.</string>
+    <string name="approach_b_long">Approach B — regular FCM push wakes the app, which renders its own banner. DR in Killed ≈ 66 %.</string>
+    <string name="approach_c_long">Approach C — FCM High-Priority + ConnectionService. Works even in Doze; native call UI on the lock screen. DR in Killed ≈ 97 %.</string>
+
+    <string name="channel_calls_name">Incoming calls</string>
+    <string name="channel_calls_description">Channel used for incoming-call notifications (Approach B fallback path).</string>
+    <string name="channel_audio_name">Active call audio</string>
+    <string name="channel_audio_description">Persistent notification while a call is in progress.</string>
+
+    <string name="incoming_call_default_caller">Unknown caller</string>
+</resources>
