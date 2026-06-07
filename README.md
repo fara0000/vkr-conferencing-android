@@ -60,7 +60,7 @@ Times are measured with `SystemClock.elapsedRealtimeNanos()` — monotonic, immu
 * **DR** — delivery ratio (per-call boolean)
 * **RT** — recovery time after a network event
 
-Events are POSTed to the bundled Node.js telemetry server in [`vkr-conferencing-stats`](../vkr-conferencing-stats).
+Events are POSTed to the bundled Node.js telemetry server in [`vkr-conferencing-stats`](https://github.com/fara0000/vkr-conferencing-stats).
 
 ## Build
 
@@ -114,9 +114,9 @@ docs/
 
 ## Related repositories
 
-* [`vkr-conferencing-ios`](../vkr-conferencing-ios) — iOS counterpart
-* [`vkr-conferencing-stats`](../vkr-conferencing-stats) — Python statistics + Node.js signaling server
-* [`vkr-conferencing-landing`](../vkr-conferencing-landing) — landing page with thesis summary
+* [`vkr-conferencing-ios`](https://github.com/fara0000/vkr-conferencing-ios) — iOS counterpart
+* [`vkr-conferencing-stats`](https://github.com/fara0000/vkr-conferencing-stats) — Python statistics + Node.js signaling server
+* [`vkr-conferencing-landing`](https://github.com/fara0000/vkr-conferencing-landing) — landing page with thesis summary
 
 ## License
 
